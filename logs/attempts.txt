@@ -1,0 +1,97 @@
+2026-03-18 10:56:13 - Unauthorized face for user 8
+2026-03-18 10:56:25 - Unauthorized face for user 8
+2026-03-18 10:56:37 - Unauthorized face for user 8
+2026-03-18 10:56:49 - Unauthorized face for user 8
+2026-03-18 10:57:01 - Unauthorized face for user 8
+2026-03-18 10:57:13 - Unauthorized face for user 8
+2026-03-18 10:57:24 - Unauthorized face for user 8
+2026-03-18 10:57:36 - Unauthorized face for user 8
+2026-03-18 10:57:48 - Unauthorized face for user 8
+2026-03-18 11:03:55 - Unauthorized face for user 8
+2026-03-18 11:04:12 - Unauthorized face for user 8
+2026-03-18 11:04:30 - Unauthorized face for user 8
+2026-03-18 11:04:49 - Unauthorized face for user 8
+2026-03-18 11:06:31 - Unauthorized face for user 8
+2026-03-18 11:06:44 - Unauthorized face for user 8
+2026-03-18 11:06:57 - Unauthorized face for user 8
+2026-03-18 11:07:09 - Unauthorized face for user 8
+2026-03-18 11:07:22 - Unauthorized face for user 8
+2026-03-18 11:12:31 - Unauthorized face for user 8
+2026-03-18 11:12:49 - Unauthorized face for user 8
+2026-03-18 11:13:07 - Unauthorized face for user 8
+2026-03-18 11:19:48 - Unauthorized face for user 8
+2026-03-18 11:20:10 - Unauthorized face for user 8
+2026-03-18 11:20:30 - Unauthorized face for user 8
+2026-03-18 11:23:17 - Unauthorized face for user 8
+2026-03-18 11:23:36 - Unauthorized face for user 8
+2026-03-18 11:24:49 - Unauthorized face for user 8
+2026-03-18 11:25:07 - Unauthorized face for user 8
+2026-03-18 11:25:58 - Unauthorized face for user 9
+2026-03-18 11:26:17 - Unauthorized face for user 9
+2026-03-18 11:29:20 - Unauthorized face for user 8
+2026-03-18 11:29:38 - Unauthorized face for user 8
+2026-03-18 11:29:57 - Unauthorized face for user 8
+2026-03-18 11:31:52 - Unauthorized face for user 8
+2026-03-18 11:32:10 - Unauthorized face for user 8
+2026-03-18 11:32:28 - Unauthorized face for user 8
+2026-03-18 20:49:59 - Unauthorized face for user 8
+2026-03-18 20:50:19 - Unauthorized face for user 8
+2026-03-18 20:50:37 - Unauthorized face for user 8
+2026-03-18 20:50:55 - Unauthorized face for user 8
+2026-03-18 20:51:13 - Unauthorized face for user 8
+2026-03-18 20:51:34 - Unauthorized face for user 8
+2026-03-31 06:01:39 - Unauthorized face for user 8
+2026-03-31 06:01:56 - Unauthorized face for user 8
+2026-03-31 06:02:14 - Unauthorized face for user 8
+2026-03-31 06:02:32 - Unauthorized face for user 8
+2026-03-31 19:50:00 - Unauthorized face for user 8
+2026-04-01 05:09:03 - Unauthorized face for user 8
+2026-04-01 05:09:20 - Unauthorized face for user 8
+2026-04-01 05:09:38 - Unauthorized face for user 8
+2026-04-01 05:10:25 - Unauthorized face for user 8
+2026-04-01 05:10:43 - Unauthorized face for user 8
+2026-04-01 05:11:02 - Unauthorized face for user 8
+2026-04-01 05:11:20 - Unauthorized face for user 8
+2026-04-01 05:11:38 - Unauthorized face for user 8
+2026-04-01 05:25:45 - Unauthorized face for user 8
+2026-04-01 05:26:03 - Unauthorized face for user 8
+2026-04-01 05:30:26 - Unauthorized face for user 8
+2026-04-01 05:30:44 - Unauthorized face for user 8
+2026-04-20 08:04:12 - Unauthorized face for user 8
+2026-04-20 08:04:37 - Unauthorized face for user 8
+2026-04-21 20:22:43 - Unauthorized face for user 8
+2026-04-21 20:23:00 - Unauthorized face for user 8
+2026-04-21 20:23:17 - Unauthorized face for user 8
+2026-04-21 21:02:37 - Unauthorized face for user 8
+2026-04-21 21:02:54 - Unauthorized face for user 8
+2026-04-22 09:45:11 - Unauthorized face for user 8
+2026-04-22 09:53:11 - Unauthorized face for user 8
+2026-04-22 09:57:27 - Unauthorized face for user 8
+2026-04-22 09:57:44 - Unauthorized face for user 8
+2026-04-22 20:22:00 - Unauthorized face (expected 1003)
+2026-04-22 20:22:18 - Unauthorized face (expected 1003)
+2026-04-26 18:02:52 - Unauthorized face (expected 1004)
+2026-04-26 18:03:11 - Unauthorized face (expected 1004)
+2026-04-26 18:03:31 - Unauthorized face (expected 1004)
+2026-04-26 18:07:01 - Unauthorized face (expected 1004)
+2026-04-26 18:07:20 - Unauthorized face (expected 1004)
+2026-04-26 18:07:40 - Unauthorized face (expected 1004)
+2026-04-26 18:58:26 - Unauthorized face (expected 1003)
+2026-04-26 18:58:44 - Unauthorized face (expected 1003)
+2026-04-27 06:40:10 - Unauthorized face (expected 1004)
+2026-04-27 06:40:32 - Unauthorized face (expected 1004)
+2026-04-27 06:40:52 - Unauthorized face (expected 1004)
+2026-04-28 04:47:58 - Unauthorized face (expected 1003)
+2026-04-28 04:48:17 - Unauthorized face (expected 1003)
+2026-04-28 04:48:36 - Unauthorized face (expected 1003)
+2026-04-28 04:49:11 - Unauthorized face (expected 1003)
+2026-04-28 17:45:17 - Unauthorized face (expected 1003)
+2026-04-28 19:07:42 - Unauthorized face (expected 1003)
+2026-04-28 19:37:22 - Unauthorized face (expected 1003)
+2026-04-28 20:12:30 - Unauthorized face (expected 1003)
+2026-04-28 20:21:11 - Unauthorized face (expected 1003)
+2026-04-28 20:21:29 - Unauthorized face (expected 1003)
+2026-04-28 20:21:48 - Unauthorized face (expected 1003)
+2026-04-28 20:22:30 - Unauthorized face (expected 1003)
+2026-04-28 20:22:50 - Unauthorized face (expected 1003)
+2026-04-28 20:23:10 - Unauthorized face (expected 1003)
