@@ -1,0 +1,2 @@
+# -SECURE-WEB-LOGIN-SYSTEM-WITH-FACIAL-RECOGNITION-BASED-MFA-AND-KEYSTROKE-BEHAVIOUR-MONITORING
+This project develops a web-based security prototype that enhances application security using Multi-Factor Authentication (MFA), facial recognition, and keystroke behaviour monitoring. The system continuously monitors user behaviour during active sessions and applies rule-based anomaly detection to identify suspicious activities. 
